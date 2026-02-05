@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f0f2f5;
+}
+
+.chat-app {
+  max-width: 420px;
+  height: 100vh;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.chat-header {
+  background: #075e54;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-body {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  background: #e5ddd5;
+}
+
+.chat-bubble {
+  max-width: 70%;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  position: relative;
+  word-wrap: break-word;
+}
+
+.sent {
+  background: #dcf8c6;
+  margin-left: auto;
+  border-bottom-right-radius: 0;
+}
+
+.received {
+  background: white;
+  margin-right: auto;
+  border-bottom-left-radius: 0;
+}
+
+.time {
+  display: block;
+  font-size: 11px;
+  color: gray;
+  text-align: right;
+  margin-top: 4px;
+}
+
+.chat-footer {
+  display: flex;
+  padding: 10px;
+  background: #f0f0f0;
+}
+
+.chat-footer input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.chat-footer button {
+  margin-left: 10px;
+  background: #075e54;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.chat-footer button:hover {
+  background: #064d45;
+}
+
+
+@media (max-width: 500px) {
+  .chat-app {
+    width: 100%;
+    height: 100vh;
+    border-radius: 0;
+  }
+}
