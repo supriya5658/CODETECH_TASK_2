@@ -1,17 +1,17 @@
-# 💻 CODETECH Task 2
+# 💬 Real-Time Chat Application
 
-## 📌 About
-
-This project was developed as **Task 2** during my internship at **CodTech IT Solutions**. It demonstrates web development concepts using HTML, CSS, and JavaScript with a simple and user-friendly interface.
+A simple and responsive **Real-Time Chat Application** built using **HTML, CSS, and JavaScript**. The application allows users to send messages, displays chat bubbles with timestamps, and stores chat history using the browser's Local Storage.
 
 ---
 
-## ✨ Features
+## 📌 Features
 
-- Clean and Responsive Design
-- Easy to Use Interface
-- Interactive Web Pages
-- Beginner-Friendly Project
+- 💬 Send and display chat messages
+- 🕒 Automatic timestamp for each message
+- 💾 Stores chat history using Local Storage
+- 📱 Fully responsive design
+- 🎨 Clean and modern chat interface
+- ⌨️ Send messages using the Enter key or Send button
 
 ---
 
@@ -19,27 +19,50 @@ This project was developed as **Task 2** during my internship at **CodTech IT So
 
 - HTML5
 - CSS3
-- JavaScript
+- JavaScript (ES6)
+- Local Storage API
 
 ---
 
-## 🚀 How to Run
-
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html` using **Live Server** or any web browser.
-
----
-
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```
-CODETECH_TASK_2/
+CODETECH_TASK_4/
 │── index.html
 │── style.css
 │── script.js
-│── assets/
+└── README.md
 ```
+
+---
+
+## 🚀 How to Run the Project
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open **index.html** in any modern web browser.
+4. Start typing messages and click the **Send** button or press **Enter**.
+
+---
+
+## 📸 Output
+
+- 💬 Chat Interface
+- 📨 Message Sending
+- 🕒 Timestamp Display
+- 💾 Local Storage Support
+- 📱 Responsive Layout
+
+---
+
+## 🔮 Future Enhancements
+
+- Add real-time communication using WebSockets.
+- User authentication and login system.
+- Emoji support.
+- Image and file sharing.
+- Online/offline user status.
+- Dark mode theme.
 
 ---
 
@@ -47,8 +70,8 @@ CODETECH_TASK_2/
 
 **Supriya Sadashiv Pujari**
 
-- GitHub: https://github.com/supriya5658
-
 ---
 
-⭐ Thank you for visiting this repository!
+## 📄 License
+
+This project was created for learning purposes as part of the **CODTECH Internship**.
